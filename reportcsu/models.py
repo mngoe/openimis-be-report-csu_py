@@ -3,7 +3,7 @@ from django.db import models
 from django.db.models import Q
 from core import models as core_models
 from medical.models import Item, Service
-from report.services import run_stored_proc_report
+# from report.services import run_stored_proc_report
 # from claim.models import Claim, ClaimService, ClaimItem, ClaimServiceService, ClaimServiceItem
 from location.models import Location, HealthFacility
 from policy.models import Policy
