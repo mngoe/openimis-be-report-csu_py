@@ -3,7 +3,7 @@ from django.db import models
 from django.db.models import Q
 from core import models as core_models
 from medical.models import Item, Service
-from report.services import run_stored_proc_report
+# from report.services import run_stored_proc_report
 # from claim.models import Claim, ClaimService, ClaimItem, ClaimServiceService, ClaimServiceItem
 from location.models import Location, HealthFacility
 from policy.models import Policy
@@ -1051,7 +1051,6 @@ def invoice_district_query(user, **kwargs):
 
     date_to_object = datetime.datetime.strptime(date_to, format)
     days_in_month = calendar.monthrange(date_to_object.year, date_to_object.month)[1]
-    print("days_in_month ", days_in_month)
     date_to_str = date_to_object.strftime("%Y/%m")
 
     facility_data = []
