@@ -12,7 +12,7 @@ report_definitions = [
         "description": "Etat de paiement par fosa CSU",
         "module": "reportcsu",
         "python_query": invoice_csu_query, 
-        "permission": ["131200"],
+        "permission": ["131215"],
     },
     {
         "name": "invoice_hiv",
